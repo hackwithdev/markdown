@@ -29,7 +29,7 @@
 
 <!-- Heading -->
 # Headings
-Headings help structure your README into clear, readable sections. Simply it makes the document easy to scan.
+Headings help structure your README into clear, readable sections. Simply, it makes the document easy to scan.
 
 > # This is a Heading
 > ```md
@@ -225,7 +225,7 @@ Used for notes, warnings, tips, or important messages.
 ```
 
 # Links
-Links lets us connect users to installation guides, docs, external pages, or related repositories.
+Links let us connect users to installation guides, docs, external pages, or related repositories.
 
 [GitHub](https://github.com)
 
@@ -250,7 +250,7 @@ Syntax:
 
 <!-- HTML -->
 # Alerts
-Alerts are use to emphasize critical information. On GitHub, they are displayed with distinctive colors and icons to indicate the significance of the content.
+Alerts are used to emphasize critical information. On GitHub, they are displayed with distinctive colors and icons to indicate the significance of the content.
 
 ### NOTE
 > [!NOTE]
@@ -291,7 +291,7 @@ Alerts are use to emphasize critical information. On GitHub, they are displayed 
 Markdown is powerful, but it has limits. GitHub supports HTML inside Markdown, letting you do layout tricks that plain Markdown cannot achieve. Below is the full detailed explanation of how HTML can enhance Markdown.
 
 ## HTML Headings
-Markdown headings are good, but HTML headings gives more control. Useful when you want alignment or mixed layout at the top.
+Markdown headings are good, but HTML headings give more control. Use them when you want alignment or a mixed layout at the top.
 
 > <h1>Heading 1</h1>
 > <h2>Heading 2</h2>
